@@ -1,7 +1,7 @@
 //              ---- registers.h ----
 // this source code (making up part of the nvme driver)
-// is copyright 2008 ScottNZ LTD, ALL RIGHTS RESERVED
-// this code is covered by the BGL (BFOS Global License)
+// is copyright 2026 Scott Parlane
+// SPDX-License-Identifier: GPL-3.0-only
 
 // What the NVM Express base specification says that a controller has, and the commands of the NVM command set
 
