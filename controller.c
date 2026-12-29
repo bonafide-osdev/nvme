@@ -11,6 +11,7 @@
 #include "sys/os.h"
 #include "extra/dma.h"
 #include "extra/threads.h"
+#include "devmgr/devmgr.h"
 
 #include "nvme.h"
 
@@ -208,6 +209,7 @@ static void run(void *param){
 	pthread_mutex_lock(&c->lock);
 	c->working = find_registers(c) && controller_reset(c);
 	if(c->working){
+		devmgr_dev_was_reset(c->device);
 		disks_find(c);
 	}
 	bool working = c->working;
